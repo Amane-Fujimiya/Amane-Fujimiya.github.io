@@ -2,6 +2,8 @@
   {
     "listing": "/blogs/index.html",
     "items": [
+      "/blogs/posts/stat_falsifier.html",
+      "/blogs/posts/Middle.html",
       "/blogs/posts/Bastion.html",
       "/blogs/posts/suffocating.html",
       "/blogs/posts/lamenting.html",
@@ -69,6 +71,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/blogs/posts/stat_falsifier.html",
+      "/blogs/posts/Middle.html",
       "/blogs/posts/Bastion.html",
       "/blogs/posts/suffocating.html",
       "/blogs/posts/lamenting.html",
